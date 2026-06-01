@@ -1,6 +1,8 @@
 import type { Product, Recommendation, SkinConcern, SkinType } from "@/types/mistif";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
+const API_BASE =
+  import.meta.env.VITE_API_BASE_URL ||
+  (import.meta.env.DEV ? "http://localhost:5000" : "https://mistif-backend.onrender.com");
 const CACHE_KEY = "mistif-product-cache";
 
 type BackendProduct = {
