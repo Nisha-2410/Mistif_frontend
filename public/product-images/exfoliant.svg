@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde7df"/>
+      <stop offset="55%" stop-color="#fff6f1"/>
+      <stop offset="100%" stop-color="#f4ccd1"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffefe"/>
+      <stop offset="100%" stop-color="#f7eeef"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" rx="56" fill="url(#bg)"/>
+  <ellipse cx="300" cy="648" rx="152" ry="30" fill="#d7b0b6" opacity="0.2"/>
+  <rect x="220" y="140" width="160" height="420" rx="54" fill="url(#bottle)"/>
+  <rect x="245" y="100" width="110" height="55" rx="18" fill="#705f66"/>
+  <rect x="242" y="275" width="116" height="84" rx="18" fill="#f9e6e7"/>
+  <text x="300" y="327" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#8d646f" letter-spacing="4">EXFOLIATE</text>
+  <text x="300" y="607" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#9e7c86">Smooth texture care</text>
+</svg>

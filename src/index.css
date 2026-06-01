@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mistif — editorial beauty-tech design system. All colors are HSL. */
+
+@layer base {
+  :root {
+    /* Surfaces */
+    --background: 32 38% 96%;            /* warm cream #FBF6F1 */
+    --foreground: 350 22% 14%;           /* warm ink */
+
+    --card: 30 50% 99%;
+    --card-foreground: 350 22% 14%;
+
+    --popover: 30 50% 99%;
+    --popover-foreground: 350 22% 14%;
+
+    /* Brand */
+    --primary: 350 50% 64%;              /* rose */
+    --primary-foreground: 32 38% 98%;
+    --primary-deep: 348 32% 47%;         /* deep rose */
+    --primary-soft: 12 60% 92%;          /* blush surface */
+
+    --secondary: 18 45% 90%;             /* nude */
+    --secondary-foreground: 350 22% 14%;
+
+    --muted: 24 30% 93%;
+    --muted-foreground: 350 8% 42%;
+
+    --accent: 350 60% 88%;               /* dusty pink */
+    --accent-foreground: 348 32% 30%;
+
+    --gold: 36 45% 60%;                  /* restrained gold */
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 32 38% 98%;
+
+    --border: 18 30% 88%;
+    --input: 18 30% 88%;
+    --ring: 350 50% 64%;
+
+    --radius: 1.25rem;
+
+    /* Editorial gradients & shadows */
+    --gradient-blush: radial-gradient(1200px 600px at 50% -10%, hsl(350 70% 92% / 0.9), transparent 60%),
+                      radial-gradient(900px 500px at 90% 10%, hsl(18 70% 90% / 0.7), transparent 60%),
+                      radial-gradient(700px 500px at 0% 80%, hsl(350 60% 92% / 0.6), transparent 60%);
+    --gradient-rose: linear-gradient(135deg, hsl(350 60% 78%) 0%, hsl(348 40% 60%) 100%);
+    --gradient-cream: linear-gradient(180deg, hsl(32 38% 97%) 0%, hsl(18 45% 94%) 100%);
+    --gradient-glass: linear-gradient(180deg, hsl(0 0% 100% / 0.75), hsl(0 0% 100% / 0.45));
+
+    --shadow-soft: 0 1px 2px hsl(348 30% 30% / 0.04), 0 12px 40px -16px hsl(348 40% 40% / 0.18);
+    --shadow-elegant: 0 20px 60px -20px hsl(348 40% 40% / 0.28);
+    --shadow-petal: 0 30px 80px -30px hsl(350 60% 50% / 0.35);
+
+    --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+
+  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', ui-serif, Georgia, serif;
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection { background: hsl(var(--primary) / 0.25); color: hsl(var(--foreground)); }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[11px] uppercase tracking-[0.22em] text-primary-deep/80 font-medium;
+  }
+  .glass {
+    background: var(--gradient-glass);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid hsl(0 0% 100% / 0.6);
+  }
+  .blush-bg {
+    background-color: hsl(var(--background));
+    background-image: var(--gradient-blush);
+  }
+  .hairline { border: 1px solid hsl(var(--border)); }
+  .lift { transition: transform 600ms var(--ease-silk), box-shadow 600ms var(--ease-silk); }
+  .lift:hover { transform: translateY(-4px); box-shadow: var(--shadow-petal); }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+  @keyframes fade-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  .animate-fade-up { animation: fade-up 700ms var(--ease-silk) both; }
+  @keyframes shimmer { 0% { background-position: -400px 0; } 100% { background-position: 400px 0; } }
+  .shimmer {
+    background: linear-gradient(90deg, hsl(var(--muted)) 0%, hsl(var(--primary-soft)) 50%, hsl(var(--muted)) 100%);
+    background-size: 800px 100%;
+    animation: shimmer 1.6s linear infinite;
+  }
+}

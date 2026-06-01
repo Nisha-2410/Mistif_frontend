@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe7e1"/>
+      <stop offset="55%" stop-color="#fff6f4"/>
+      <stop offset="100%" stop-color="#f3cad0"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffefe"/>
+      <stop offset="100%" stop-color="#f8edf0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" rx="56" fill="url(#bg)"/>
+  <ellipse cx="300" cy="620" rx="165" ry="34" fill="#d7b3ba" opacity="0.2"/>
+  <rect x="170" y="245" width="260" height="240" rx="52" fill="url(#jar)"/>
+  <rect x="190" y="190" width="220" height="70" rx="28" fill="#7d676f"/>
+  <rect x="210" y="310" width="180" height="72" rx="16" fill="#fae8ec"/>
+  <text x="300" y="356" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#916774" letter-spacing="4">MOISTURE</text>
+  <text x="300" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#a3828c">Barrier-loving cream</text>
+</svg>

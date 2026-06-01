@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7d6df"/>
+      <stop offset="55%" stop-color="#fff0ea"/>
+      <stop offset="100%" stop-color="#f2bfcd"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffdfd"/>
+      <stop offset="100%" stop-color="#f7ecef"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" rx="56" fill="url(#bg)"/>
+  <ellipse cx="300" cy="655" rx="155" ry="30" fill="#d4a8b3" opacity="0.18"/>
+  <path d="M215 180h170l-20 360c-4 33-28 52-65 52h0c-37 0-61-19-65-52z" fill="url(#tube)"/>
+  <rect x="240" y="135" width="120" height="52" rx="16" fill="#6d5c63"/>
+  <rect x="236" y="285" width="128" height="88" rx="18" fill="#fae3e8"/>
+  <text x="300" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#8c616e" letter-spacing="4">SPF 50</text>
+  <text x="300" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#9a7984">Daily UV shield</text>
+</svg>
